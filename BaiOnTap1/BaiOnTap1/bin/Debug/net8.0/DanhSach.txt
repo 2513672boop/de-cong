@@ -1,0 +1,2 @@
+QL,Mario,34,California,2124892,Giam doc,9999999,Nhan su
+NV,DA,12,3 Isoal,3125624,Nhan Vien,2000
